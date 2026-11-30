@@ -8,6 +8,7 @@
     - [传统抽象与代码生成](#传统抽象与代码生成)
   - [golden file / golden test / baseline test](#golden-file--golden-test--baseline-test)
   - [灰度测试](#灰度测试)
+  - [消融实验](#消融实验)
   - [MVP](#mvp)
   - [ROI](#roi)
   - [POC](#poc)
@@ -52,6 +53,10 @@
 灰度测试（也叫灰度发布或金丝雀发布）就是：
 
 > 先让一小部分用户先用新功能，没问题了再慢慢扩大到全部用户。
+
+## 消融实验
+
+> 通过做减法来定位关键部分，去掉冗余部分
 
 ## MVP
 
