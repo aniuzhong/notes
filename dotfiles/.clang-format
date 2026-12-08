@@ -1,9 +1,8 @@
+---
 Language: Cpp
-
-BasedOnStyle: Google
-UseTab: Never
+BasedOnStyle: LLVM
 IndentWidth: 4
-TabWidth: 4
-ColumnLimit: 0
 AccessModifierOffset: -4
+UseTab: Never
+LineEnding: LF
 SortIncludes: false
