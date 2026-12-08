@@ -11,12 +11,14 @@
     - [多桌面](#多桌面)
   - [软件支持情况](#软件支持情况)
     - [Flatpak](#flatpak)
+    - [Steam](#steam)
+    - [Google Chrome](#google-chrome)
+    - [VSCode](#vscode)
+    - [微信](#微信)
+    - [OBS Studio](#obs-studio)
     - [yazi](#yazi)
-    - [Chrome](#chrome)
-    - [VS Code](#vs-code)
     - [v2rayN](#v2rayn)
     - [企业微信 (不支持)](#企业微信-不支持)
-    - [个人微信](#个人微信)
 
 未激活 ≠ 功能阉割。现状继续用完全没问题。
 
@@ -88,6 +90,49 @@ sudo chattr +i /etc/apt/sources.list /etc/apt/sources.list.d
 
 [自编译便携版](https://gitee.com/aniuzhong/flatpak-1.18.6-kylin-v10-x86_64)
 
+### Steam
+
+```bash
+flatpak install --user -y flathub com.valvesoftware.Steam
+```
+
+### Google Chrome
+
+> 在 Kylin（NVIDIA+UKUI）上跑**官方 Chrome + 登录 Google 账号 + 书签同步**。结论是**官方 deb 灰屏、CfT 不能同步，只能走 flatpak `com.google.Chrome`**。
+
+```bash
+flatpak install --user -y flathub com.google.Chrome
+```
+
+### VSCode
+
+- 官方 deb 可安装版本：
+  - code_1.134.0-1787078834_amd64.deb
+  - ...
+  - code_1.149.0-1796167719_amd64.deb
+
+- Flatpak
+  ```bash
+  flatpak install --user -y flathub com.visualstudio.code
+  ```
+
+### 微信
+
+- Flatpak
+  ```bash
+  flatpak install --user -y com.tencent.WeChat
+  ```
+
+- [官方 deb 下载地址](https://linux.weixin.qq.com/en)
+
+### OBS Studio
+
+> apt 源版本低，编译成本高
+
+```bash
+flatpak install --user -y com.obsproject.Studio
+```
+
 ### yazi
 
 ```bash
@@ -107,18 +152,6 @@ cp /tmp/yazimusl/yazi-x86_64-unknown-linux-musl/{yazi,ya} ~/.local/bin/
 yazi --version
 ```
 
-### Chrome
-
-> 在 Kylin（NVIDIA+UKUI）上跑**官方 Chrome + 登录 Google 账号 + 书签同步**。结论是**官方 deb 灰屏、CfT 不能同步，只能走 flatpak `com.google.Chrome`**。
-
-### VS Code
-
-可安装版本：
-
-- code_1.134.0-1787078834_amd64.deb
-- ...
-- code_1.149.0-1796167719_amd64.deb
-
 ### v2rayN
 
 当前最新版 7.21.2 下载 `v2rayN-linux-64.zip` 可运行，`deb` 版本安装不上。
@@ -126,7 +159,3 @@ yazi --version
 ### 企业微信 (不支持)
 
 不支持，已尝试过若干办法。
-
-### 个人微信
-
-支持，[下载地址](https://linux.weixin.qq.com/en)
