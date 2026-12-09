@@ -15,10 +15,11 @@
     - [Google Chrome](#google-chrome)
     - [VSCode](#vscode)
     - [微信](#微信)
+  - [WPS 365](#wps-365)
     - [OBS Studio](#obs-studio)
     - [yazi](#yazi)
     - [v2rayN](#v2rayn)
-    - [企业微信 (不支持)](#企业微信-不支持)
+    - [企业微信](#企业微信)
 
 未激活 ≠ 功能阉割。现状继续用完全没问题。
 
@@ -92,7 +93,7 @@ sudo chattr +i /etc/apt/sources.list /etc/apt/sources.list.d
 
 ### Steam
 
-```bash
+```shell
 flatpak install --user -y flathub com.valvesoftware.Steam
 ```
 
@@ -100,7 +101,7 @@ flatpak install --user -y flathub com.valvesoftware.Steam
 
 > 在 Kylin（NVIDIA+UKUI）上跑**官方 Chrome + 登录 Google 账号 + 书签同步**。结论是**官方 deb 灰屏、CfT 不能同步，只能走 flatpak `com.google.Chrome`**。
 
-```bash
+```shell
 flatpak install --user -y flathub com.google.Chrome
 ```
 
@@ -112,18 +113,24 @@ flatpak install --user -y flathub com.google.Chrome
   - code_1.149.0-1796167719_amd64.deb
 
 - Flatpak
-  ```bash
+  ```shell
   flatpak install --user -y flathub com.visualstudio.code
   ```
 
 ### 微信
 
 - Flatpak
-  ```bash
+  ```shell
   flatpak install --user -y com.tencent.WeChat
   ```
 
 - [官方 deb 下载地址](https://linux.weixin.qq.com/en)
+
+## WPS 365
+
+```shell
+flatpak install --user -y flathub cn.wps.wps_365
+```
 
 ### OBS Studio
 
@@ -156,6 +163,6 @@ yazi --version
 
 当前最新版 7.21.2 下载 `v2rayN-linux-64.zip` 可运行，`deb` 版本安装不上。
 
-### 企业微信 (不支持)
+### 企业微信
 
-不支持，已尝试过若干办法。
+[个人移植版](https://gitee.com/aniuzhong/wecom-kylin-v10)
