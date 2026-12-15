@@ -16,8 +16,9 @@
   - [⛑️ Sandboxie-Plus](#️-sandboxie-plus)
     - [需要隔离运行的软件](#需要隔离运行的软件)
   - [Powershell 7](#powershell-7)
+  - [Windows Terminal](#windows-terminal)
   - [⛑️ Window Sandbox](#️-window-sandbox)
-  - [🗑️ Uninstall Tool](#️-uninstall-tool)
+  - [🗑️ Uninstall Tool (已废弃, 使用 Agent 卸载)](#️-uninstall-tool-已废弃-使用-agent-卸载)
     - [Pre-installed apps (that safe to uninstall)](#pre-installed-apps-that-safe-to-uninstall)
   - [🛒 Microsoft Store](#-microsoft-store)
     - [Microsoft Store - Generation Project](#microsoft-store---generation-project)
@@ -37,6 +38,7 @@
     - [二、安装 office](#二安装-office)
     - [三、安装许可证](#三安装许可证)
     - [四、激活 office](#四激活-office)
+  - [Node.js](#nodejs)
   - [Others](#others)
 
 ## 🔐 Activate Windows 10 Professional
@@ -137,6 +139,12 @@ Press <kbd>Win</kbd> + <kbd>X</kbd>, then click **Windows PowerShell (Admin)**.
 winget install --id Microsoft.PowerShell --exact
 ```
 
+## Windows Terminal
+
+```shell
+winget install --id Microsoft.WindowsTerminal --exact --source winget
+```
+
 ## ⛑️ Window Sandbox
 
 火中取栗。
@@ -145,7 +153,7 @@ winget install --id Microsoft.PowerShell --exact
 Enable-WindowsOptionalFeature -FeatureName "Containers-DisposableClientVM" -All -Online
 ```
 
-## 🗑️ Uninstall Tool
+## 🗑️ Uninstall Tool (已废弃, 使用 Agent 卸载)
 
 > Uninstall Tool 的免费版为 Geek Uninstaller
 
@@ -312,6 +320,14 @@ kms9.MSGuides.com
 1. 输入kms主机地址。
 2. 保存设置。
 3. 点击等待完成
+
+## Node.js
+
+使用 fnm 管理多版本 Node.js
+
+```shell
+winget install Schniz.fnm
+```
 
 ## Others
 
